@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Vue3 Chrome Extension",
+  "version": "1.0.0",
+  "description": "基于 Vue3 的 Chrome 扩展示例",
+  "action": {
+    "default_title": "一体化增强"
+  },
+
+  "side_panel": { "default_path": "index.html" },
+  "permissions": ["activeTab","sidePanel","system.display"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.baidu.com/*"],
+      "js": ["src/content/main.js"]
+    }
+  ],
+  "background": {
+      "service_worker": "./src/background.js",
+      "type": "module"
+  },
+  "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    
+      }
+}

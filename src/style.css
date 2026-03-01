@@ -1,0 +1,23 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+body,
+html{
+  margin: 0;
+  padding: 0;
+}
+#app{
+ 
+  height: 100vh;
+
+}
+* {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased; /* 抗锯齿，大屏显示更清晰 */
+  -moz-osx-font-smoothing: grayscale;
+}
